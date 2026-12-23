@@ -1,0 +1,12 @@
+{
+  "name": "crm-no-whatsapp",
+  "description": "CRM simples para WhatsApp Web, conduzido pelo Claude com a sua aprovação.",
+  "owner": { "name": "lucasnevez" },
+  "plugins": [
+    {
+      "name": "crm-no-whatsapp",
+      "source": "./plugins/crm-no-whatsapp",
+      "description": "Etiquetas, próxima ação, planilha e lembretes na agenda. Nada muda sem o seu ok."
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+# Instalação
+
+Faça uma etapa por vez e espere a resposta. A instalação pode parar e continuar depois.
+
+## 1. Explicar o risco, antes de tudo
+Diga com estas palavras, ou mais simples:
+
+> Este CRM usa o Claude para ler e etiquetar conversas no WhatsApp Web. Os termos do WhatsApp restringem automação e extração automática de dados. Mesmo sem enviar mensagens, com você presente e em lotes pequenos, o número pode ser suspenso. O que aparecer na tela também pode ficar no histórico do seu Claude. Você entende e aceita testar neste número?
+
+Só um "sim" claro da pessoa dona do número permite seguir. Se ela não aceitar ou tiver dúvida, ofereça a demonstração e pare. Outra pessoa não pode aceitar por ela.
+
+## 2. Conferir o que já existe
+- Google Chrome com a extensão do Claude e WhatsApp Web conectado.
+- Conectores do Google ligados: planilhas (Sheets), arquivos (Drive) e agenda (Calendar). Se faltar, mande abrir Personalizar > Conectores.
+- Peça para trocar o modo de permissão, no menu junto ao campo de mensagem, para **aprovar manualmente** durante o piloto. O painel costuma começar em aprovação automática.
+
+## 3. Perguntas
+1. Qual é o seu negócio, em uma frase? Tem mais de um assunto no mesmo número?
+2. O WhatsApp é Business? É o mesmo número da vida pessoal?
+3. Que etiquetas ou listas você já usa?
+4. Estas etapas servem? (mostre `etapas.md` resumido)
+5. Quem são os seus contatos? (tipos) De onde eles vêm? (origens)
+6. Em quantos dias costuma retomar quem não respondeu?
+7. Quer lembretes na sua Agenda Google? Em que horário do dia?
+
+Não apague nem renomeie etiqueta que já existe. Mostre como as antigas combinam com as novas e pergunte. Some as que existem e as novas: o limite mais citado no Business é 20; confira na tela.
+
+## 4. Criar a planilha
+Mostre o que vai criar e peça ok. Crie "CRM no WhatsApp" com as três abas de `registro.md` e preencha a Config, com `modo` = `ensaio`. Se já existir uma com esse nome, use-a; não crie outra.
+
+## 5. Teste de tela, com um contato autorizado
+Use um contato fictício ou de alguém que aceitou participar. Peça ok para o teste e confira cada item:
+1. Ver a lista de conversas sem abrir nenhuma.
+2. Achar o telefone do contato.
+3. Aplicar uma etiqueta e pedir para a pessoa olhar no celular. Voltar como estava.
+4. Editar o nome e olhar no celular. Voltar como estava.
+5. Marcar a conversa como não lida.
+6. Gravar uma linha no Historico.
+7. Criar um lembrete de teste na agenda e ver se apareceu no celular.
+
+Entregue uma tabela: funcionou, não funcionou, não testado. O que falhou fica desligado: diga isso e não tente contornar.
+
+## 6. Criar etiquetas
+Mostre a lista e peça ok. Crie só as que faltam.
+
+## 7. Ensaio
+Rode `dia.md` com até 5 contatos **sem aplicar nada**. Pergunte o que ela mudaria. Ajuste a Config. Só depois que ela disser que está bom, mude `modo` para `piloto`.
