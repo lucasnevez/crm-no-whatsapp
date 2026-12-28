@@ -1,10 +1,12 @@
 # CRM no WhatsApp
 
-Um CRM simples para quem atende pelo WhatsApp Web. O Claude lê as conversas que você escolher, sugere etiqueta e próxima ação, espera o seu ok, aplica, anota em uma planilha sua e marca o lembrete na sua agenda.
+Um CRM simples para quem atende pelo WhatsApp Web. Você conversa com o Claude, e ele usa a extensão do Chrome para trabalhar no WhatsApp que já está conectado no seu navegador. Ele lê as conversas que você escolher, sugere etiqueta e próxima ação, espera o seu ok, aplica, anota em uma planilha sua e marca o lembrete na sua agenda.
 
-> **Leia antes.** Os termos do WhatsApp restringem automação e extração automática de dados. Mesmo sem enviar mensagens, **o seu número pode ser suspenso**. Usar com você presente e em lotes pequenos reduz a exposição, mas não torna o uso autorizado. Não use em um número que você não pode perder. Projeto independente, sem ligação com WhatsApp, Meta, Google ou Anthropic.
+> **Nenhuma mensagem sai sem a sua aprovação.** O Claude mostra o contato e o texto exato, e só envia depois do seu "pode enviar".
 
-**Estado: versão 0.1, piloto.** O pacote foi validado e instalado no Claude Code. Falta testar a instalação pela tela de plugins e o uso em um WhatsApp real.
+> **Leia antes.** Os termos do WhatsApp restringem automação e extração automática de dados. Mesmo sem enviar mensagens, **o seu número pode ser suspenso**. Usar com você presente e em lotes pequenos reduz a exposição, mas não torna o uso autorizado. Enviar pelo Claude, mesmo com aprovação, pode aumentar o risco. Não use em um número que você não pode perder. Projeto independente, sem ligação com WhatsApp, Meta, Google ou Anthropic.
+
+**Estado: versão 0.2, piloto.** O pacote foi validado e instalado no Claude Code. Falta testar a instalação pela tela de plugins e o uso em um WhatsApp real.
 
 ## Como funciona
 1. **Ler:** você escolhe as conversas.
@@ -16,7 +18,7 @@ Um CRM simples para quem atende pelo WhatsApp Web. O Claude lê as conversas que
 Você também pode falar normalmente: "a Marina virou quente, visita na terça às 15h" ou "volta como estava".
 
 ## O que ele não faz
-Não envia mensagens, não apaga nada, não dispara em massa, não roda sozinho e não abre conversas que você não escolheu.
+Não envia mensagem sem a sua aprovação do texto exato, não apaga nada, não dispara em massa, não roda sozinho e não abre conversas que você não escolheu.
 
 ## Comandos
 | Digite `/` e escolha | Para |

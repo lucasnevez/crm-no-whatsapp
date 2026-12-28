@@ -15,4 +15,5 @@ Fica no Google da própria pessoa. Se a etiqueta do WhatsApp e a planilha discor
 - Datas: `AAAA-MM-DD`.
 - `interesse` é uma frase, não a conversa.
 - Antes de acrescentar em Contatos, procure o telefone. Se já existe, atualize a linha.
+- Mensagem enviada: `campo` = `mensagem`, `de` vazio, `para` = `enviada`, `motivo` em uma frase. Não copie o texto.
 - Escreva no Historico logo depois de conferir cada mudança, não no fim do lote.

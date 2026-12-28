@@ -1,5 +1,9 @@
 # Instalar
 
+Depois de instalado, você cuida do WhatsApp **conversando com o Claude**. Ele usa a extensão no Chrome para ver o WhatsApp Web conectado no seu navegador.
+
+**Nenhuma mensagem sai sem a sua aprovação.** O Claude mostra o contato e o texto exato, e só envia depois do seu "pode enviar".
+
 Você precisa de um plano pago do Claude, Google Chrome com a extensão do Claude, WhatsApp Web e uma conta Google.
 
 ## Passo 1: cole este prompt no Claude
@@ -15,6 +19,8 @@ Não sou programador. Me guie em português simples, um passo por vez, e espere 
    - em qualquer outro lugar, me mande abrir https://claude.ai/customize/plugins, clicar em Adicionar, depois em Adicionar marketplace, colar o endereço do repositório e instalar "CRM no WhatsApp". Eu aviso quando terminar.
 3. Me peça para abrir uma conversa nova no painel do Claude no Chrome, com o WhatsApp Web aberto, digitar / e escolher "instalar", do CRM no WhatsApp.
 
+Deixe claro para mim, logo no começo: vou conversar com você aqui no Claude, e você vai usar a extensão do Chrome com o WhatsApp Web conectado no meu navegador. E nenhuma mensagem pode ser enviada sem eu aprovar, antes, o contato e o texto exato.
+
 Não diga que instalou sem conferir. Não abra meu WhatsApp nesta etapa e não mude nada sem o meu ok.
 ```
 
@@ -22,7 +28,7 @@ Por que há cliques: no aplicativo e no site do Claude, quem adiciona um plugin 
 
 ## Passo 2: configurar
 
-No painel do Claude no Chrome, digite `/` e escolha **instalar**, do CRM no WhatsApp. Ele explica o risco, faz sete perguntas, cria a sua planilha, testa a tela com um contato e termina em **modo ensaio**, sem mudar nada.
+No painel do Claude no Chrome, digite `/` e escolha **instalar**, do CRM no WhatsApp. Ele explica como vocês vão conversar, repete que nenhuma mensagem sai sem a sua aprovação, explica o risco, faz sete perguntas, cria a sua planilha, testa a tela com um contato e termina em **modo ensaio**, sem mudar nada.
 
 Quer só ver? Escolha **demonstracao**. Não abre o WhatsApp.
 

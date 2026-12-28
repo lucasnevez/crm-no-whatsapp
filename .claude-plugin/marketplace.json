@@ -6,7 +6,7 @@
     {
       "name": "crm-no-whatsapp",
       "source": "./plugins/crm-no-whatsapp",
-      "description": "Etiquetas, próxima ação, planilha e lembretes na agenda. Nada muda sem o seu ok."
+      "description": "Etiquetas, próxima ação, planilha e lembretes na agenda. Nada muda e nenhuma mensagem sai sem o seu ok."
     }
   ]
 }

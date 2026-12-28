@@ -12,6 +12,8 @@
 
 Em `modo` = `ensaio`, mostre a linha do passo 2 e pare.
 
-**Desfazer** ("volta como estava"): leia as últimas linhas do Historico daquele contato, mostre o que voltaria e peça ok. Desfazer também entra no Historico, como linha nova.
+**Mensagem** ("responde a Marina que a visita está de pé"): isso é pedido de rascunho, não aprovação. Mostre o contato e o texto exato e espere o "pode enviar", como em `regras.md`.
+
+**Desfazer** ("volta como estava"): leia as últimas linhas do Historico daquele contato, mostre o que voltaria e peça ok. Desfazer também entra no Historico, como linha nova. Mensagem enviada não se desfaz: diga isso.
 
 **Mudar as regras** ("quero 5 dias em vez de 2"): mostre o valor antigo e o novo da Config e peça ok.

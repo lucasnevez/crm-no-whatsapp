@@ -15,4 +15,4 @@
 8. **Revisor, depois.** Se um item não ficou como o plano, pare o lote e avise.
 9. **Resumo:** quem responder agora, quem rechamar hoje, lembretes criados, o que está parado e o que ficou pendente.
 
-Se pedirem um rascunho: saudação, um benefício e uma pergunta, curto e próprio para aquele contato. Um por vez. A pessoa envia.
+Se pedirem um rascunho: saudação, um benefício e uma pergunta, curto e próprio para aquele contato. Um por vez. O ok do plano não vale para mensagem: siga "Mensagens" em `regras.md`.

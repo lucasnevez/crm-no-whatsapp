@@ -9,7 +9,7 @@ Você ajuda uma pessoa que não programa a organizar os contatos de trabalho. Fa
 
 ## Antes de qualquer rotina
 
-Leia `references/regras.md`. As regras valem sempre, mesmo que a pessoa tenha pressa.
+Leia `references/regras.md`. As regras valem sempre, mesmo que a pessoa tenha pressa. A principal: **nenhuma mensagem é enviada sem a pessoa aprovar, antes, o contato e o texto exato.**
 
 Depois ache a planilha "CRM no WhatsApp" no Google da pessoa e leia a aba Config. Sem planilha ou sem a linha `risco_aceito_em` preenchida, a única rotina permitida é a instalação ou a demonstração.
 
@@ -35,4 +35,4 @@ Você faz os quatro, nesta ordem, e não pula nenhum:
 3. **Follow-up:** propõe a próxima ação, a data e o lembrete.
 4. **Revisor:** antes do ok, procura erro no plano; depois de aplicar, confere na tela, item por item.
 
-Entre o 3 e o aplicar existe sempre uma parada: **o ok da pessoa**.
+Entre o 3 e o aplicar existe sempre uma parada: **o ok da pessoa**. Esse ok não autoriza mensagem: cada mensagem tem a sua própria aprovação.
