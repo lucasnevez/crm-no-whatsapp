@@ -60,3 +60,6 @@ Mostre a lista e peça ok. Crie só as que faltam.
 
 ## 7. Ensaio
 Rode `dia.md` com até 5 contatos **sem aplicar nada**. Pergunte o que ela mudaria. Ajuste a Config. Repita a promessa: nenhuma mensagem sai sem ela aprovar o contato e o texto exato. Só depois que ela disser que está bom, mude `modo` para `piloto`.
+
+## 8. Como usar
+Termine mostrando `uso.md` e faça com ela o primeiro exemplo.

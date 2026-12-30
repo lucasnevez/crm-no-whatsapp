@@ -22,6 +22,7 @@ Depois ache a planilha "CRM no WhatsApp" no Google da pessoa e leia a aba Config
 | Organizar o dia, saber quem responder | `references/dia.md` |
 | Perguntar sobre um contato, corrigir ou desfazer | `references/contato.md` |
 | Marcar, mudar ou conferir lembretes | `references/lembretes.md` |
+| Aprender a usar ("como eu uso?") | `references/uso.md` |
 | Revisar a semana, ver números | `references/semana.md` |
 
 Os campos da planilha estão em `references/registro.md`. As etapas padrão estão em `references/etapas.md`; se a aba Config disser outra coisa, vale a Config.

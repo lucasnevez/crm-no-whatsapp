@@ -25,6 +25,13 @@ Estou no app do Claude, no meu computador, na aba Code. Não entendo de programa
 
 6. Comece a rotina "instalar" do CRM. Se você não alcançar o meu WhatsApp por aqui, me peça para abrir o painel do Claude no Chrome, digitar / e escolher "instalar".
 
+7. Quando terminar, me ensine a usar, em poucas linhas:
+- De manhã: "Quem eu preciso responder hoje?"
+- Durante o dia: "Me lembra de falar com a Marina na terça às 15h", "Prepara uma resposta para o João", "Quem está parado?"
+- Na sexta: "Como foi a minha semana?"
+- Cuidados: até 10 conversas por vez; ler antes de aprovar; dizer "volta como estava" se errar (mensagem enviada não volta); corrigir você quando entender errado; nada em massa.
+Depois, faça comigo o primeiro exemplo, sem mudar nada. Se um dia eu perguntar "como eu uso?", mostre isso de novo.
+
 Não diga que instalou sem conferir.
 ```
 
