@@ -6,7 +6,7 @@ Um CRM simples para quem atende pelo WhatsApp Web. Você conversa com o Claude, 
 
 > **Leia antes.** Os termos do WhatsApp restringem automação e extração automática de dados. Mesmo sem enviar mensagens, **o seu número pode ser suspenso**. Usar com você presente e em lotes pequenos reduz a exposição, mas não torna o uso autorizado. Enviar pelo Claude, mesmo com aprovação, pode aumentar o risco. Não use em um número que você não pode perder. Projeto independente, sem ligação com WhatsApp, Meta, Google ou Anthropic.
 
-**Estado: versão 0.2, piloto.** O pacote foi validado e instalado no Claude Code. Falta testar a instalação pela tela de plugins e o uso em um WhatsApp real.
+**Estado: versão 0.2, piloto.** O pacote foi validado e instalado no Claude Code. Falta testar o CRM dentro de um projeto, a instalação pela tela de plugins e o uso em um WhatsApp real.
 
 ## Como funciona
 1. **Ler:** você escolhe as conversas.
@@ -31,7 +31,7 @@ Não envia mensagem sem a sua aprovação do texto exato, não apaga nada, não 
 | semana | Revisar e ver números |
 
 ## Instalar
-Siga [INSTALAR.md](INSTALAR.md). Há um prompt pronto para colar.
+Siga [INSTALAR.md](INSTALAR.md). Você cria um projeto só para o CRM no Claude Code e cola um prompt pronto.
 
 ## Seus dados
 A planilha e a agenda ficam na sua conta Google. O autor deste projeto não recebe nada. O que o Claude lê na tela pode ficar no histórico da sua conta do Claude. Você é responsável pelos dados dos seus contatos; guarde só o necessário.

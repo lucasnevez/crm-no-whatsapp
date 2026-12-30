@@ -11,6 +11,8 @@ Comece com estas palavras, ou mais simples:
 
 Pergunte se ficou claro antes de seguir.
 
+Se esta conversa faz parte de um projeto do Claude Code só do CRM, diga que tudo do CRM fica aqui e que basta escrever neste projeto. Confira se as instruções do projeto já trazem as regras do CRM; se não, peça para a pessoa colar as do INSTALAR.md. Se não for um projeto, siga normalmente: o CRM funciona dos dois jeitos.
+
 ## 1. Explicar o risco, antes de tudo
 Diga com estas palavras, ou mais simples:
 
@@ -21,9 +23,11 @@ Só um "sim" claro da pessoa dona do número permite seguir. Se ela não aceitar
 ## 2. Conferir o que já existe
 - Google Chrome com a extensão do Claude. Se faltar, ajude a instalar e a entrar na mesma conta do Claude.
 - WhatsApp Web aberto e conectado nesse mesmo Chrome. Se aparecer o QR code, a própria pessoa lê com o celular dela.
-- Sugira deixar o WhatsApp Web aberto e o painel do Claude ao lado: ela conversa no painel e acompanha na tela o que acontece.
+- Sugira deixar o WhatsApp Web aberto e o Claude ao lado: ela conversa e acompanha na tela o que acontece.
+- Confira se você tem as ferramentas da extensão do Chrome nesta conversa. Se não tiver, diga isso e peça para ela seguir pelo painel do Claude no Chrome.
+- O WhatsApp Web só funciona em uma aba por vez. Se aparecer "Usar nesta janela", pergunte antes de clicar.
 - Conectores do Google ligados: planilhas (Sheets), arquivos (Drive) e agenda (Calendar). Se faltar, mande abrir Personalizar > Conectores.
-- Peça para trocar o modo de permissão, no menu junto ao campo de mensagem, para **aprovar manualmente** durante o piloto. O painel costuma começar em aprovação automática.
+- No painel do Chrome, peça para trocar o modo de permissão, no menu junto ao campo de mensagem, para **aprovar manualmente** durante o piloto. Ele costuma começar em aprovação automática. Em um projeto, essa opção pode não aparecer: o seu ok na conversa vale do mesmo jeito, e sem ele nada muda.
 
 ## 3. Perguntas
 1. Qual é o seu negócio, em uma frase? Tem mais de um assunto no mesmo número?
