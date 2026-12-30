@@ -11,7 +11,7 @@ Comece com estas palavras, ou mais simples:
 
 Pergunte se ficou claro antes de seguir.
 
-Se esta conversa faz parte de um projeto do Claude Code só do CRM, diga que tudo do CRM fica aqui e que basta escrever neste projeto. Confira se as instruções do projeto já trazem as regras do CRM; se não, peça para a pessoa colar as do INSTALAR.md. Se não for um projeto, siga normalmente: o CRM funciona dos dois jeitos.
+Se esta conversa faz parte de um projeto do Claude Code só do CRM, diga que tudo do CRM fica aqui e que basta escrever neste projeto. Confira se as instruções do projeto já trazem as regras do CRM; se não, proponha guardar estas e peça ok: "Projeto só do CRM. Português simples. Use a habilidade crm. Nenhuma mensagem sai sem eu aprovar antes o contato e o texto exato. Nenhuma mudança sem o meu ok. Só uma conversa por vez usa o WhatsApp Web. Não guarde na memória dados dos meus contatos." Se não for um projeto, siga normalmente: o CRM funciona dos dois jeitos.
 
 ## 1. Explicar o risco, antes de tudo
 Diga com estas palavras, ou mais simples:
