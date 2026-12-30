@@ -1,7 +1,7 @@
 {
   "name": "crm-no-whatsapp",
   "displayName": "CRM no WhatsApp",
-  "version": "0.2.5",
+  "version": "0.2.6",
   "description": "Organiza os contatos de trabalho do WhatsApp Web com etiquetas, próxima ação, planilha e lembretes na agenda. Mostra o plano e só muda algo depois do seu ok. Nenhuma mensagem é enviada sem você aprovar o texto exato.",
   "author": { "name": "lucasnevez" },
   "license": "MIT"
