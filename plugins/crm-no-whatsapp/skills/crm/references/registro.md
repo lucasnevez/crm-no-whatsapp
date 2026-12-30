@@ -11,7 +11,7 @@ Fica no Google da própria pessoa. Se a etiqueta do WhatsApp e a planilha discor
 **Aba Historico** (só acrescenta, nunca edita)
 `data_hora`, `telefone`, `campo`, `de`, `para`, `motivo`, `aprovado_por`
 
-- Telefone como texto, com país e DDD: `+55 45 90000-0000`.
+- Telefone como texto, com país e DDD: `+55 45 90000-0000`. **Ao gravar, ponha um apóstrofo na frente:** `'+55 45 90000-0000`. Sem ele, o Google entende como conta e a célula vira `#ERROR!`. O apóstrofo não aparece. Leia de volta para conferir.
 - Datas: `AAAA-MM-DD`.
 - `interesse` é uma frase, não a conversa.
 - Antes de acrescentar em Contatos, procure o telefone. Se já existe, atualize a linha.
