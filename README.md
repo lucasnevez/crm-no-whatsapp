@@ -31,7 +31,7 @@ Não envia mensagem sem a sua aprovação do texto exato, não apaga nada, não 
 | semana | Revisar e ver números |
 
 ## Instalar
-Siga [INSTALAR.md](INSTALAR.md). Você cria um projeto só para o CRM no Claude Code e cola um prompt pronto.
+Siga [INSTALAR.md](INSTALAR.md). É só copiar um texto pronto e colar no Claude: ele guia o resto.
 
 ## Seus dados
 A planilha e a agenda ficam na sua conta Google. O autor deste projeto não recebe nada. O que o Claude lê na tela pode ficar no histórico da sua conta do Claude. Você é responsável pelos dados dos seus contatos; guarde só o necessário.
